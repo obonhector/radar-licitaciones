@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-27T14:59:28Z",
- "total": 1708,
- "new": 410,
- "contracts": 239,
- "grant_calls": 1469,
+ "generated_at": "2026-11-28T14:09:12Z",
+ "total": 2462,
+ "new": 754,
+ "contracts": 749,
+ "grant_calls": 1713,
  "errors": [],
  "sources": [
   "PLACE",
