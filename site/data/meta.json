@@ -1,10 +1,12 @@
 {
- "generated_at": "2026-12-16T01:06:19Z",
+ "generated_at": "2026-12-16T15:57:12Z",
  "total": 5000,
- "new": 356,
- "contracts": 1649,
- "grant_calls": 3351,
- "errors": [],
+ "new": 362,
+ "contracts": 1538,
+ "grant_calls": 3462,
+ "errors": [
+  "PLACE: <urlopen error timed out>"
+ ],
  "sources": [
   "PLACE",
   "BDNS convocatorias"
